@@ -9,6 +9,5 @@ Welcome to the Cook-Time wiki!
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
-+ [Back-End Routes](back-end routes)
-+ [Front-End routes](front-end routes)
-
++ [Back-End Routes](https://github.com/AndersKindall/Cook-Time/wiki/back-end-routes)
++ [Front-End Routes](https://github.com/AndersKindall/Cook-Time/wiki/front-end-routes)
