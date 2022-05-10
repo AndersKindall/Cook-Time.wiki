@@ -6,7 +6,7 @@ Welcome to the Cook-Time wiki!
 
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
++ [Back-End Routes](back-end routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
