@@ -1,0 +1,15 @@
+# Back-End Routes
+
+## `users`
+* `POST /api/users` - sign up
+
+## `comments`
+* `POST /api/comments` - creates a comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - delete a comment
+
+## `recipes`
+* `GET /api/recipes/:id` - returns a recipe
+
+## `saves` 
+* `POST /api/saves` - saves a recipe
