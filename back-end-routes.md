@@ -11,6 +11,7 @@
 ## `recipes`
 * `GET /api/recipes/:id` - returns a recipe and its comments
 * `GET /api/recipes` - shows all recipes
+* `GET /api/recipes/search` - shows all recipes matching search
 
 ## `saves` 
 * `POST /api/saves` - saves a recipe
