@@ -9,7 +9,7 @@
 * `DELETE /api/comments/:id` - delete a comment
 
 ## `recipes`
-* `GET /api/recipes/:id` - returns a recipe
+* `GET /api/recipes/:id` - returns a recipe and its comments
 * `GET /api/recipes` - shows all recipes
 
 ## `saves` 
