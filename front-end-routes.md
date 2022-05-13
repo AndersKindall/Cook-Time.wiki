@@ -1,7 +1,20 @@
 # Front-End Routes
 
-* All pages have `NavBar` at the top with search bar, logout link and link to `SavedRecipes`
-* `/` - front page with highlighted `recipes` in a `RecipeSlider`
-* `/users/:userId` - shows `users` `saves` in `SavedRecipes`
-* `/recipes` - shows all `recipes` in `RecipesIndex`
-* `/recipes/:recipeId` - shows a `recipe` matching `recipeId` in the  `RecipeShowPage`, as well as all `comments` belonging to that `recipe` in a `CommentsIndex` as well as a `CommentForm` to post a new `comment` 
+* All Pages
+     * `NavBar`
+        * Search Bar
+        * Login/Logout link dependent on if there is an active session
+        * Link to `SavedRecipes` of current `user`
+* `/`
+    * Front page with highlighted `recipes` in `RecipeCarousel`
+* `/users/:userId`
+    * Shows `user` `saves` in `SavedRecipes`
+* `/recipes`
+    * Shows all `recipes` in `RecipesIndex`
+* `/recipes/:recipeId` 
+    * Shows a `recipe` matching `recipeId` in the `RecipeShowPage`
+    * All `comments` belonging to that `recipe` in a `CommentsIndex` 
+    * `CommentForm` to post a new `comment`
+* `/recipes/search/:query`
+    * Shows `recipes` matching the `:query` wildcard
+
