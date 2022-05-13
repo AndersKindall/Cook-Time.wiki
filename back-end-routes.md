@@ -13,3 +13,4 @@
 
 ## `saves` 
 * `POST /api/saves` - saves a recipe
+* `DELETE /api/saves/:id` - deletes a save
