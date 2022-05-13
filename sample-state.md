@@ -37,14 +37,14 @@
             1: {
                id: 1, 
                recipeId: 2,
-               amount: "1/2 cup",
-               ingredientName: "olive oil"
+               amount: "1/2",
+               ingredientName: "cup olive oil"
             },
             2: {
                id: 1, 
                recipeId: 1,
-               amount: "1 pound",
-               ingredientName: "hot or sweet Italian sausage, or a combination"
+               amount: "1",
+               ingredientName: "pound hot or sweet Italian sausage, or a combination"
             },
             3: {
                id: 1, 
