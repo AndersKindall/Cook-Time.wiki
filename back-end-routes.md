@@ -16,4 +16,6 @@
 * `POST /api/saves` - saves a recipe
 * `DELETE /api/saves/:id` - deletes a save
 
-No routes needed for login and logout, modal screen will show on screen when logged out user attempts to access a recipe or recipe box. 
+## `session`
+* `POST /api/session` - login a user
+* `DELETE /api/session` - logout a user
