@@ -2,7 +2,7 @@ Welcome to the Cook-Time wiki!
 
 # CookTime Proposal
 
-[CookTime Heroku]() (non-functioning link)
+[CookTime Heroku](https://cook-time1.herokuapp.com/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
